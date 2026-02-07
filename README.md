@@ -25,5 +25,3 @@ This project focuses on predicting stock prices using **Long Short-Term Memory (
 - **Jupyter Notebook**
 
 ---
-
-## 📂 Project Structure
